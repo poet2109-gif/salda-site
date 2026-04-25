@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Salda</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Noto Sans JP", sans-serif;
+    background: #F5EFE6;
+    color: #15203E;
+    line-height: 1.7;
+    padding: 60px 24px 100px;
+  }
+  .container { max-width: 720px; margin: 0 auto; }
+  .nav { margin-bottom: 40px; font-size: 14px; }
+  .nav a { color: #6B6B6B; text-decoration: none; }
+  .lang-switcher { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
+  .lang-switcher a {
+    padding: 6px 14px;
+    background: rgba(21, 32, 62, 0.06);
+    border-radius: 100px;
+    text-decoration: none;
+    color: #15203E;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .lang-switcher a:hover { background: rgba(21, 32, 62, 0.12); }
+  h1 {
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+  }
+  .effective {
+    color: #6B6B6B;
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 48px;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(21, 32, 62, 0.1);
+  }
+  h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 28px;
+    margin-bottom: 8px;
+  }
+  p { margin-bottom: 14px; color: #2C3552; }
+  ul { margin-left: 24px; margin-bottom: 14px; }
+  li { margin-bottom: 8px; color: #2C3552; }
+  a { color: #15203E; }
+  code {
+    background: rgba(21, 32, 62, 0.08);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+  }
+  th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid rgba(21, 32, 62, 0.1);
+    font-size: 14px;
+  }
+  th { font-weight: 700; background: rgba(21, 32, 62, 0.04); }
+  .lang-section { margin-bottom: 80px; }
+  hr {
+    border: none;
+    border-top: 1px solid rgba(21, 32, 62, 0.15);
+    margin: 80px 0;
+  }
+  .contact-box {
+    background: rgba(21, 32, 62, 0.05);
+    padding: 24px;
+    border-radius: 14px;
+    margin-top: 24px;
+  }
+  .contact-box p { margin: 0; }
+  .footer {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(21, 32, 62, 0.1);
+    color: #888;
+    font-size: 13px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <a href="./">← Salda</a>
+    </div>
+    
+    <div class="lang-switcher">
+      <a href="#en">English</a>
+      <a href="#ko">한국어</a>
+      <a href="#ja">日本語</a>
+    </div>
+    
+    <!-- ============ ENGLISH ============ -->
+    <div id="en" class="lang-section">
+      <h1>Privacy Policy</h1>
+      <p class="effective">Effective: May 2026 · Last updated: April 25, 2026</p>
+      
+      <p>Salda is built and operated by <strong>Poetic Labs</strong>, an independent solo studio. This policy explains what data Salda collects, how it is used, and the choices you have. We tried to keep it short and plain.</p>
+      
+      <h2>1. Summary</h2>
+      <ul>
+        <li>Salda is offline-first. Most data lives on your device.</li>
+        <li>If you sign in, only your <strong>email and password</strong> are sent to our authentication service.</li>
+        <li>Your check-in records sync to <strong>your own private Firestore document</strong>. Poetic Labs does not read or analyze them.</li>
+        <li>Banner ads are served by Google AdMob. We do not send your personal data to advertisers.</li>
+        <li>You can delete your account and all data anytime from Settings → Account → Delete Account.</li>
+      </ul>
+      
+      <h2>2. What we collect</h2>
+      
+      <h3>2.1 Account information</h3>
+      <ul>
+        <li><strong>Email address</strong> — required for sign-in and password recovery.</li>
+        <li><strong>Password</strong> — securely hashed by Firebase Authentication. We never see it in plain text.</li>
+      </ul>
+      <p>If you choose Guest Mode, we collect <strong>no account information at all</strong>.</p>
+      
+      <h3>2.2 App content</h3>
+      <p>Salda stores the records you create — check-ins, saved quotes, settings — locally on your device. If you are signed in, these are also synced to <strong>your own document</strong> in our Firestore database. We do not read or share your records.</p>
+      
+      <h3>2.3 Information not collected</h3>
+      <ul>
+        <li>No name, phone number, address, or birthday.</li>
+        <li>No location data.</li>
+        <li>No contacts, photos, or microphone access.</li>
+        <li>No device identifiers used for tracking.</li>
+        <li>No third-party analytics (no Google Analytics, no Mixpanel, no Amplitude, etc.).</li>
+      </ul>
+      
+      <h2>3. Third-party services</h2>
+      <p>Salda relies on the following services to function. Each service has its own privacy policy.</p>
+      
+      <table>
+        <tr><th>Service</th><th>Purpose</th><th>Data shared</th></tr>
+        <tr>
+          <td><strong>Firebase Authentication</strong> (Google)</td>
+          <td>Sign-in, password reset</td>
+          <td>Email, password (hashed)</td>
+        </tr>
+        <tr>
+          <td><strong>Cloud Firestore</strong> (Google)</td>
+          <td>Sync your records across devices</td>
+          <td>Your check-in records, saved quotes, settings — under your account only</td>
+        </tr>
+        <tr>
+          <td><strong>Google AdMob</strong></td>
+          <td>Banner ads (only revenue source)</td>
+          <td>Standard ad request data (IP, device type, language, etc.) — not linked to your Salda account</td>
+        </tr>
+        <tr>
+          <td><strong>Apple App Store / Google Play</strong></td>
+          <td>App distribution and updates</td>
+          <td>Standard store metrics (downloads, crashes) — anonymous</td>
+        </tr>
+        <tr>
+          <td><strong>Expo Notifications</strong></td>
+          <td>Local reminders only (no push server)</td>
+          <td>None — runs entirely on your device</td>
+        </tr>
+      </table>
+      
+      <p>Relevant policies:</p>
+      <ul>
+        <li>Firebase: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+        <li>Google AdMob: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
+        <li>Apple App Store: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+        <li>Google Play: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+      </ul>
+      
+      <h2>4. Advertising</h2>
+      <p>Salda v1.0 displays <strong>banner ads only</strong> (no interstitial, no rewarded, no video) at the bottom of some screens. Ads are served by Google AdMob.</p>
+      <p>AdMob may collect standard data (IP address, device type, ad interactions) to deliver ads. This is not linked to your Salda account or your records. You can opt out of personalized ads in your device settings.</p>
+      
+      <h2>5. Children's privacy</h2>
+      <p>Salda is intended for users aged 13 and older. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
+      
+      <h2>6. Your rights</h2>
+      <p>You have the following rights regarding your data:</p>
+      <ul>
+        <li><strong>Access</strong> — view all your records anytime within the app.</li>
+        <li><strong>Correct</strong> — edit or delete any record from within the app.</li>
+        <li><strong>Delete</strong> — Settings → Account → Delete Account permanently erases your sign-in credentials and all records from our servers.</li>
+        <li><strong>Export</strong> — contact us and we'll send you a copy of your data.</li>
+      </ul>
+      
+      <h2>7. Data retention</h2>
+      <p>We keep your data for as long as your account exists. When you delete your account, all records are removed within 30 days. Backups may persist for a short period before being purged.</p>
+      
+      <h2>8. International transfers</h2>
+      <p>Firebase services are operated by Google and may store data on servers in the United States or other countries. By using Salda, you consent to this transfer.</p>
+      
+      <h2>9. Changes to this policy</h2>
+      <p>If this policy changes meaningfully, we will update this page and announce the change inside the app. Continued use after the update means you accept the new policy.</p>
+      
+      <h2>10. Contact</h2>
+      <div class="contact-box">
+        <p>Questions, concerns, or data requests:</p>
+        <p style="margin-top: 10px;">
+          📮 <a href="mailto:poet2109@gmail.com">poet2109@gmail.com</a>
+        </p>
+        <p style="margin-top: 8px; font-size: 14px; color: #6B6B6B;">
+          Operated by Poetic Labs · Republic of Korea
+        </p>
+      </div>
+    </div>
+    
+    <hr>
+    
+    <!-- ============ KOREAN ============ -->
+    <div id="ko" class="lang-section">
+      <h1>개인정보 처리방침</h1>
+      <p class="effective">시행일: 2026년 5월 · 최종 업데이트: 2026년 4월 25일</p>
+      
+      <p>살다(SALDA)는 1인 독립 스튜디오 <strong>Poetic Labs</strong>가 만들고 운영합니다. 이 방침은 살다가 어떤 데이터를 수집하고, 어떻게 사용하며, 어떤 권리가 있는지를 설명합니다. 짧고 명확하게 적었습니다.</p>
+      
+      <h2>1. 요약</h2>
+      <ul>
+        <li>살다는 오프라인 우선 앱입니다. 대부분의 데이터는 사용자 기기에 저장됩니다.</li>
+        <li>로그인 시, <strong>이메일과 비밀번호</strong>만 인증 서비스로 전송됩니다.</li>
+        <li>체크인 기록은 <strong>사용자 본인의 비공개 Firestore 문서</strong>에 동기화됩니다. Poetic Labs는 이를 읽거나 분석하지 않습니다.</li>
+        <li>배너 광고는 Google AdMob을 통해 제공됩니다. 사용자 개인정보를 광고주에게 전송하지 않습니다.</li>
+        <li>설정 → 계정 → 계정 삭제에서 언제든 계정과 모든 데이터를 삭제할 수 있습니다.</li>
+      </ul>
+      
+      <h2>2. 수집하는 정보</h2>
+      
+      <h3>2.1 계정 정보</h3>
+      <ul>
+        <li><strong>이메일 주소</strong> — 로그인과 비밀번호 복구에 사용됩니다.</li>
+        <li><strong>비밀번호</strong> — Firebase Authentication에서 안전하게 해시 처리됩니다. 평문으로 보관하지 않습니다.</li>
+      </ul>
+      <p>게스트 모드를 선택하시면 <strong>계정 정보가 전혀 수집되지 않습니다</strong>.</p>
+      
+      <h3>2.2 앱 내 콘텐츠</h3>
+      <p>살다는 사용자가 만든 기록(체크인, 저장한 글귀, 설정)을 기기에 로컬 저장합니다. 로그인 상태라면 <strong>사용자 본인의 문서</strong>로 Firestore에 동기화됩니다. 저희는 이를 읽거나 공유하지 않습니다.</p>
+      
+      <h3>2.3 수집하지 않는 정보</h3>
+      <ul>
+        <li>이름, 전화번호, 주소, 생년월일 — 수집하지 않음</li>
+        <li>위치 정보 — 수집하지 않음</li>
+        <li>연락처, 사진, 마이크 — 접근 권한 요청하지 않음</li>
+        <li>추적용 기기 식별자 — 사용하지 않음</li>
+        <li>제3자 분석 도구 — 사용하지 않음 (Google Analytics, Mixpanel, Amplitude 등 일체 없음)</li>
+      </ul>
+      
+      <h2>3. 제3자 서비스</h2>
+      <p>살다는 다음 서비스를 사용합니다. 각 서비스는 자체 개인정보 처리방침이 있습니다.</p>
+      
+      <table>
+        <tr><th>서비스</th><th>용도</th><th>공유 데이터</th></tr>
+        <tr>
+          <td><strong>Firebase Authentication</strong> (Google)</td>
+          <td>로그인, 비밀번호 재설정</td>
+          <td>이메일, 비밀번호(해시)</td>
+        </tr>
+        <tr>
+          <td><strong>Cloud Firestore</strong> (Google)</td>
+          <td>기기 간 기록 동기화</td>
+          <td>체크인 기록, 저장한 글귀, 설정 — 본인 계정 한정</td>
+        </tr>
+        <tr>
+          <td><strong>Google AdMob</strong></td>
+          <td>배너 광고 (유일한 수익원)</td>
+          <td>표준 광고 요청 데이터 (IP, 기기 종류, 언어 등) — 살다 계정과 연결되지 않음</td>
+        </tr>
+        <tr>
+          <td><strong>Apple App Store / Google Play</strong></td>
+          <td>앱 배포 및 업데이트</td>
+          <td>표준 스토어 지표 (다운로드 수, 충돌 등) — 익명</td>
+        </tr>
+        <tr>
+          <td><strong>Expo Notifications</strong></td>
+          <td>로컬 알림 (푸시 서버 없음)</td>
+          <td>없음 — 기기에서만 작동</td>
+        </tr>
+      </table>
+      
+      <p>관련 정책:</p>
+      <ul>
+        <li>Firebase: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+        <li>Google AdMob: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
+        <li>Apple App Store: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+        <li>Google Play: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+      </ul>
+      
+      <h2>4. 광고</h2>
+      <p>살다 v1.0은 일부 화면 하단에 <strong>배너 광고만</strong> 표시합니다 (전면 광고, 보상형 광고, 동영상 광고 없음). 광고는 Google AdMob이 제공합니다.</p>
+      <p>AdMob은 광고 송출을 위해 표준 데이터(IP 주소, 기기 종류, 광고 상호작용)를 수집할 수 있습니다. 이는 살다 계정이나 사용자의 기록과 연결되지 않습니다. 기기 설정에서 맞춤형 광고를 끌 수 있습니다.</p>
+      
+      <h2>5. 아동 개인정보 보호</h2>
+      <p>살다는 만 13세 이상 사용자를 대상으로 합니다. 13세 미만 아동의 개인정보를 알고 수집하지 않습니다. 만일 아동이 개인정보를 제공한 사실을 알게 되시면 연락 주시기 바랍니다. 즉시 삭제하겠습니다.</p>
+      
+      <h2>6. 사용자의 권리</h2>
+      <p>사용자는 본인 데이터에 대해 다음 권리를 갖습니다:</p>
+      <ul>
+        <li><strong>열람</strong> — 앱 내에서 모든 기록을 언제든 볼 수 있습니다.</li>
+        <li><strong>정정</strong> — 앱 내에서 기록을 수정하거나 삭제할 수 있습니다.</li>
+        <li><strong>삭제</strong> — 설정 → 계정 → 계정 삭제로 로그인 정보와 모든 기록을 서버에서 영구 삭제합니다.</li>
+        <li><strong>이동</strong> — 연락 주시면 데이터 사본을 보내드립니다.</li>
+      </ul>
+      
+      <h2>7. 보유 기간</h2>
+      <p>계정이 존재하는 동안 데이터를 보관합니다. 계정 삭제 시 30일 이내에 모든 기록이 제거됩니다. 백업은 짧은 기간 후 정리됩니다.</p>
+      
+      <h2>8. 국외 이전</h2>
+      <p>Firebase 서비스는 Google이 운영하며, 데이터가 미국 또는 기타 국가의 서버에 저장될 수 있습니다. 살다 사용은 이러한 이전에 동의함을 의미합니다.</p>
+      
+      <h2>9. 정책 변경</h2>
+      <p>이 정책이 의미 있게 변경되면 이 페이지를 갱신하고 앱 내에 공지합니다. 변경 후에도 계속 사용하시는 것은 새 정책에 동의함을 의미합니다.</p>
+      
+      <h2>10. 문의</h2>
+      <div class="contact-box">
+        <p>질문, 우려, 데이터 요청:</p>
+        <p style="margin-top: 10px;">
+          📮 <a href="mailto:poet2109@gmail.com">poet2109@gmail.com</a>
+        </p>
+        <p style="margin-top: 8px; font-size: 14px; color: #6B6B6B;">
+          운영: Poetic Labs · 대한민국
+        </p>
+      </div>
+    </div>
+    
+    <hr>
+    
+    <!-- ============ JAPANESE ============ -->
+    <div id="ja" class="lang-section">
+      <h1>プライバシーポリシー</h1>
+      <p class="effective">施行日: 2026年5月 · 最終更新: 2026年4月25日</p>
+      
+      <p>サルダ(SALDA)は、独立した一人スタジオ <strong>Poetic Labs</strong> が制作・運営しています。本ポリシーは、サルダがどのようなデータを収集し、どのように使用するか、ユーザーの権利について説明します。短く明確にまとめました。</p>
+      
+      <h2>1. 概要</h2>
+      <ul>
+        <li>サルダはオフラインファーストです。ほとんどのデータは端末上に保存されます。</li>
+        <li>サインインする場合、<strong>メールアドレスとパスワード</strong>のみが認証サービスに送信されます。</li>
+        <li>チェックイン記録は<strong>あなた専用の非公開 Firestore ドキュメント</strong>に同期されます。Poetic Labs はこれを読んだり分析したりしません。</li>
+        <li>バナー広告は Google AdMob によって配信されます。個人情報を広告主に送信することはありません。</li>
+        <li>設定 → アカウント → アカウント削除 から、いつでもアカウントと全データを削除できます。</li>
+      </ul>
+      
+      <h2>2. 収集する情報</h2>
+      
+      <h3>2.1 アカウント情報</h3>
+      <ul>
+        <li><strong>メールアドレス</strong> — サインインとパスワード復旧に使用します。</li>
+        <li><strong>パスワード</strong> — Firebase Authentication により安全にハッシュ化されます。平文では保管しません。</li>
+      </ul>
+      <p>ゲストモードを選択した場合、<strong>アカウント情報は一切収集されません</strong>。</p>
+      
+      <h3>2.2 アプリ内コンテンツ</h3>
+      <p>サルダは、ユーザーが作成した記録(チェックイン、保存した言葉、設定)を端末にローカル保存します。サインイン中は、<strong>あなた専用のドキュメント</strong>として Firestore に同期されます。私たちはこれを読んだり共有したりしません。</p>
+      
+      <h3>2.3 収集しない情報</h3>
+      <ul>
+        <li>氏名、電話番号、住所、生年月日 — 収集しません</li>
+        <li>位置情報 — 収集しません</li>
+        <li>連絡先、写真、マイク — アクセス権限を要求しません</li>
+        <li>追跡用デバイスIDなど — 使用しません</li>
+        <li>第三者分析ツール — 使用しません(Google Analytics、Mixpanel、Amplitude など一切なし)</li>
+      </ul>
+      
+      <h2>3. 第三者サービス</h2>
+      <p>サルダは以下のサービスを利用しています。各サービスには独自のプライバシーポリシーがあります。</p>
+      
+      <table>
+        <tr><th>サービス</th><th>用途</th><th>共有データ</th></tr>
+        <tr>
+          <td><strong>Firebase Authentication</strong> (Google)</td>
+          <td>サインイン、パスワード再設定</td>
+          <td>メールアドレス、パスワード(ハッシュ)</td>
+        </tr>
+        <tr>
+          <td><strong>Cloud Firestore</strong> (Google)</td>
+          <td>デバイス間の記録同期</td>
+          <td>チェックイン記録、保存した言葉、設定 — ご自身のアカウントに限定</td>
+        </tr>
+        <tr>
+          <td><strong>Google AdMob</strong></td>
+          <td>バナー広告(唯一の収益源)</td>
+          <td>標準的な広告リクエストデータ(IP、デバイス種別、言語など) — サルダのアカウントとは紐付けません</td>
+        </tr>
+        <tr>
+          <td><strong>Apple App Store / Google Play</strong></td>
+          <td>アプリの配布・更新</td>
+          <td>標準ストア指標(ダウンロード数、クラッシュなど) — 匿名</td>
+        </tr>
+        <tr>
+          <td><strong>Expo Notifications</strong></td>
+          <td>ローカル通知のみ(プッシュサーバーなし)</td>
+          <td>なし — 端末上で完結</td>
+        </tr>
+      </table>
+      
+      <p>関連ポリシー:</p>
+      <ul>
+        <li>Firebase: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+        <li>Google AdMob: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
+        <li>Apple App Store: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+        <li>Google Play: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+      </ul>
+      
+      <h2>4. 広告</h2>
+      <p>サルダ v1.0 は、一部画面の下部に<strong>バナー広告のみ</strong>を表示します(インタースティシャル、リワード、動画広告は使用しません)。広告は Google AdMob により配信されます。</p>
+      <p>AdMob は広告配信のため、標準的なデータ(IPアドレス、デバイス種別、広告との操作)を収集することがあります。これはサルダのアカウントや記録と紐付けられません。端末の設定からパーソナライズ広告をオフにできます。</p>
+      
+      <h2>5. 子どものプライバシー</h2>
+      <p>サルダは13歳以上の利用を想定しています。13歳未満の子どもから故意に個人情報を収集することはありません。お子様が個人情報を提供したと思われる場合はご連絡ください。直ちに削除します。</p>
+      
+      <h2>6. ユーザーの権利</h2>
+      <p>ご自身のデータについて以下の権利があります:</p>
+      <ul>
+        <li><strong>閲覧</strong> — アプリ内でいつでもすべての記録を見ることができます。</li>
+        <li><strong>修正</strong> — アプリ内で記録の編集・削除ができます。</li>
+        <li><strong>削除</strong> — 設定 → アカウント → アカウント削除 から、ログイン情報とすべての記録をサーバーから完全削除できます。</li>
+        <li><strong>移行</strong> — ご連絡いただければデータのコピーをお送りします。</li>
+      </ul>
+      
+      <h2>7. 保管期間</h2>
+      <p>アカウントが存在する間、データを保管します。アカウント削除時には、30日以内にすべての記録を削除します。バックアップは短期間後に整理されます。</p>
+      
+      <h2>8. 国外移転</h2>
+      <p>Firebase サービスは Google により運営されており、データはアメリカ合衆国など他国のサーバーに保存される場合があります。サルダの利用は、この移転への同意を意味します。</p>
+      
+      <h2>9. ポリシーの変更</h2>
+      <p>本ポリシーが大きく変更される場合、本ページを更新し、アプリ内でお知らせします。変更後も継続してご利用いただくことは、新ポリシーへの同意を意味します。</p>
+      
+      <h2>10. お問い合わせ</h2>
+      <div class="contact-box">
+        <p>ご質問、ご懸念、データに関するご請求:</p>
+        <p style="margin-top: 10px;">
+          📮 <a href="mailto:poet2109@gmail.com">poet2109@gmail.com</a>
+        </p>
+        <p style="margin-top: 8px; font-size: 14px; color: #6B6B6B;">
+          運営: Poetic Labs · 大韓民国
+        </p>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p>© 2026 Poetic Labs</p>
+      <p style="margin-top: 6px;">
+        <a href="./support.html" style="color: #15203E;">Support</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
